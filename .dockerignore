@@ -1,0 +1,13 @@
+/node_modules
+/vendor
+.env
+.git
+.gitignore
+.editorconfig
+.gitattributes
+/storage/*.key
+/storage/logs/*
+/bootstrap/cache/*
+phpunit.xml
+Dockerfile
+.dockerignore
